@@ -1,0 +1,232 @@
+# GRADE MANAGEMENT SYSTEM
+
+## Internship Project Documentation
+
+### Student Name
+
+Roshan Kawadkar
+
+### Internship Week
+
+Week 2: Control Flow & Arrays
+
+### Project Title
+
+Grade Management System
+
+---
+
+# 1. Project Overview
+
+The Grade Management System is a Java console-based application developed to manage student marks and grades. The system stores marks for multiple subjects, calculates averages, assigns grade categories, and generates performance reports.
+
+---
+
+# 2. Project Objectives
+
+* To learn arrays and array operations in Java.
+* To implement control flow statements such as loops and switch cases.
+* To calculate averages, highest marks, and lowest marks.
+* To assign grades based on student performance.
+* To generate performance reports.
+
+---
+
+# 3. Technologies Used
+
+* Java
+* VS Code
+* JDK 17
+* GitHub
+
+---
+
+# 4. Project Structure
+
+Control Flow & Arrays/
+
+├── README.md
+
+├── src/
+
+│   ├── GradeManagementSystem.java
+
+│   ├── StudentGrade.java
+
+│   ├── GradeCalculator.java
+
+│   └── ReportGenerator.java
+
+├── docs/
+
+├── examples/
+
+└── screenshots/
+
+---
+
+# 5. Features Implemented
+
+* Add Student Marks
+* View All Students
+* Calculate Average Marks
+* Find Highest Marks
+* Find Lowest Marks
+* Grade Categorization
+* Performance Report Generation
+* Input Validation
+* Search Student Records
+
+---
+
+# 6. Grade Categorization
+
+| Average Marks | Grade |
+| ------------- | ----- |
+| 90 - 100      | A     |
+| 80 - 89       | B     |
+| 70 - 79       | C     |
+| 60 - 69       | D     |
+| Below 60      | F     |
+
+---
+
+# 7. Data Structure Used
+
+Arrays are used to store:
+
+* Student Names
+* Subject Marks
+* Average Marks
+
+Advantages:
+
+* Easy data storage
+* Fast access using index positions
+* Suitable for fixed-size student records
+
+---
+
+# 8. Program Flow
+
+1. Display Menu
+2. Add Student Marks
+3. View Student Records
+4. Calculate Averages
+5. Generate Reports
+6. Exit Program
+
+---
+
+# 9. Installation Guide
+
+1. Install JDK 17 or later.
+2. Open the project in VS Code.
+3. Open Terminal.
+4. Compile the program:
+
+javac *.java
+
+5. Run the application:
+
+java GradeManagementSystem
+
+---
+
+# 10. User Manual
+
+## Add Student Marks
+
+Allows users to enter student marks for multiple subjects.
+
+## View Students
+
+Displays all stored student records.
+
+## Calculate Averages
+
+Calculates average marks and assigned grades.
+
+## Generate Report
+
+Displays performance statistics and grade distribution.
+
+## Exit
+
+Terminates the application.
+
+---
+
+# 11. Technical Requirements Fulfilled
+
+✓ Arrays for student names and marks
+
+✓ Average calculation
+
+✓ Highest and lowest marks calculation
+
+✓ Grade categorization
+
+✓ Menu-driven interface
+
+✓ Search functionality
+
+✓ Input validation
+
+✓ Performance reports
+
+---
+
+# 12. Testing Evidence
+
+### Test Case 1
+
+Input:
+Marks = 95, 90, 88, 92, 91
+
+Expected Grade:
+A
+
+Result:
+PASS
+
+### Test Case 2
+
+Input:
+Marks = 75, 72, 70, 78, 74
+
+Expected Grade:
+C
+
+Result:
+PASS
+
+### Test Case 3
+
+Input:
+Marks = 45, 50, 55, 40, 48
+
+Expected Grade:
+F
+
+Result:
+PASS
+
+---
+
+# 13. Screenshots
+
+Insert screenshots of:
+
+* Main Menu
+* Add Student Marks
+* View Students
+* Average Calculation
+* Grade Report
+* Performance Summary
+
+---
+
+# 14. Conclusion
+
+The Grade Management System successfully demonstrates Java programming fundamentals, arrays, control flow statements, input validation, grade calculations, and report generation. The project fulfills all requirements of Week 2: Control Flow & Arrays.
